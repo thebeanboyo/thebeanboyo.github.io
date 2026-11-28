@@ -15090,5 +15090,27 @@
             "Blue Burmese (30%)"
         ],
         "Mutation": "Mane Frizzy"
+    },
+    {
+        "Date": "November 27th, 2026",
+        "Base": "Ember",
+        "Skin": "Welsummer",
+        "Genetics": "Golden Dark Countershaded Special",
+        "Eyes": "Sectoral Red & Sunburst",
+        "ManeColor": "Sunspot",
+        "ManeShape": "Savage",
+        "Markings": [
+            "Tangor Dorsal Line (67%)",
+            "Red Freckles 2 (90%)",
+            "Red Margay (100%)",
+            "Fiery Roan (65%)",
+            "Goridhe Quail Flecks (70%)",
+            "Henna Civet (100%)",
+            "Feline 8 Fiery (22%)",
+            "Gold Panther (56%)",
+            "Red Burmese (38%)",
+            "Gold Paw Carving (61%)"
+        ],
+        "Mutation": "None"
     }
 ]
