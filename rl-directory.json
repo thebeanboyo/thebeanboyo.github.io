@@ -15112,5 +15112,49 @@
             "Gold Paw Carving (61%)"
         ],
         "Mutation": "None"
+    },
+    {
+        "Date": "December 4th, 2026",
+        "Base": "Zloto",
+        "Skin": "Peach",
+        "Genetics": "Golden Medium Countershaded Special",
+        "Eyes": "Sectoral Crimson & Midnight",
+        "ManeColor": "Marigold",
+        "ManeShape": "Royal",
+        "Markings": [
+            "Ginger Freckles 3 (100%)",
+            "Ginger Roan (70%)",
+            "Silky Inverted Merle Thick (40%)",
+            "Silky Rims (100%)",
+            "Feline 2 Gold (70%)",
+            "Feline 8 Ginger (100%)",
+            "Dim Mahogany (60%)",
+            "Goridhe Quail Flecks (60%)",
+            "Silky Underfelt (90%)",
+            "Ginger Civet (90%)"
+        ],
+        "Mutation": "None"
+    },
+    {
+        "Date": "December 11th, 2026",
+        "Base": "Sapela",
+        "Skin": "Pale",
+        "Genetics": "Red Light Solid Rare",
+        "Eyes": "Fern",
+        "ManeColor": "Flaxen",
+        "ManeShape": "Royal",
+        "Markings": [
+            "Black Rogue (77%)",
+            "Dark Brown Ocelot (100%)",
+            "Blue Crackle (59%)",
+            "Brown Civet (68%)",
+            "Blue Burmese (100%)",
+            "Dark Brown Margay (97%)",
+            "Feline 8 Black (99%)",
+            "Leg Banding Lilac (98%)",
+            "Sunspot Undercover (47%)",
+            "Dim Brown (40%)"
+        ],
+        "Mutation": "None"
     }
 ]
