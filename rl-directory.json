@@ -15156,5 +15156,27 @@
             "Dim Brown (40%)"
         ],
         "Mutation": "None"
+    },
+    {
+        "Date": "December 18th, 2026",
+        "Base": "Rime",
+        "Skin": "Clouded",
+        "Genetics": "Black Medium Countershaded Special",
+        "Eyes": "Aquamarine",
+        "ManeColor": "Horizon",
+        "ManeShape": "Tsavo",
+        "Markings": [
+            "Vitiligo 3 (100%)",
+            "Cherry Snuggle (50%)",
+            "Lilac Dorsal Line (80%)",
+            "Vitiligo 6 (100%)",
+            "Pearl Underfelt (60%)",
+            "Lilac Ocelot (35%)",
+            "Appaloosa 1 White (100%)",
+            "Rime Reverse Vitiligo Mash (60%)",
+            "Lilac Eye Rims (100%)",
+            "Dawn Lace (70%)"
+        ],
+        "Mutation": "Clawless"
     }
 ]
