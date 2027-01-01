@@ -15178,5 +15178,27 @@
             "Dawn Lace (70%)"
         ],
         "Mutation": "Clawless"
+    },
+    {
+        "Date": "December 25th, 2026",
+        "Base": "Mistletoe",
+        "Skin": "Quail",
+        "Genetics": "Black Light Countershaded Special",
+        "Eyes": "Kiwifruit",
+        "ManeColor": "Citrine",
+        "ManeShape": "Royal",
+        "Markings": [
+            "Feline 10 Senegal (67%)",
+            "Bushveld Siamese (91%)",
+            "Pistachio Crumbing (45%)",
+            "Bushveld Brindle (71%)",
+            "Appaloosa 1 Senegal (74%)",
+            "Pistachio Shine (28%)",
+            "Feline 3 Senegal (37%)",
+            "Algae Panther (40%)",
+            "Bushveld Freckles 2 (90%)",
+            "Algae Margay (52%)"
+        ],
+        "Mutation": "None"
     }
 ]
